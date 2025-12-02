@@ -1,29 +1,28 @@
 import './App.css';
+import React from 'react';
+import { AuthProvider, useAuth } from './contexts/AuthContext';
+import Login from './components/Login';
+import Chat from './components/Chat';
 
-function App() {
+function AppInner() {
+  const { user } = useAuth();
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
+    <div className="App-root">
+      <header className="App-top">
+        <h1>JarvisEdu — Prototype</h1>
+        <div className="tag">MVP: Chat éducatif</div>
       </header>
+      <main className="App-main">
+        {!user ? <Login /> : <Chat />}
+      </main>
     </div>
   );
 }
 
-export default App;
+export default function App() {
+  return (
+    <AuthProvider>
+      <AppInner />
+    </AuthProvider>
+  );
+}
