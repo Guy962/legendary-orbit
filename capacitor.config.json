@@ -1,0 +1,6 @@
+{
+  "appId": "com.yourorg.jarvisedu",
+  "appName": "JarvisEdu",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

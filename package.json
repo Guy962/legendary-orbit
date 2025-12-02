@@ -20,7 +20,13 @@
     "start": "BROWSER=none WDS_SOCKET_PORT=0 vite --port 3000",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "vitest"
+    "test": "vitest",
+    "build:web": "vite build",
+    "cap:add-android": "npx cap add android",
+    "cap:sync": "npx cap sync",
+    "cap:open-android": "npx cap open android",
+    "cap:copy": "npx cap copy",
+    "pwa:serve": "vite preview --port 5173"
   },
   "eslintConfig": {
     "extends": [
@@ -41,9 +47,12 @@
     ]
   },
   "devDependencies": {
+    "@capacitor/cli": "^5.0.0",
+    "@capacitor/core": "^5.0.0",
     "@vitejs/plugin-react": "^4.7.0",
     "jsdom": "^26.1.0",
     "vite": "^6.3.6",
+    "vite-plugin-pwa": "^0.18.2",
     "vitest": "^3.0.7"
   }
 }

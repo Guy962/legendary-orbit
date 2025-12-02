@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "1764604540493",
+    "email": "jarvis-test@example.com",
+    "password": "$2b$10$bnA2h50IraQ4.uzTqGrP3uLJ9t10yx0SOXurU6zFaQkRHcMwM4jJ6",
+    "role": "student",
+    "createdAt": "2025-12-01T15:55:40.493Z"
+  },
+  {
+    "id": "1764604570924",
+    "email": "test2@example.com",
+    "password": "$2b$10$1X9gbiBxEtquyvbvGRK2veTtb2x/DIJFtT8eJmz9AypfKvLdto9.y",
+    "role": "student",
+    "createdAt": "2025-12-01T15:56:10.924Z"
+  },
+  {
+    "id": "1764604624558",
+    "email": "test-llm@example.com",
+    "password": "$2b$10$Ro4wpzhUthIRRjAukhFtguOdH4Os.JRtZpO0sdFkEI1QnhxMzapcG",
+    "role": "student",
+    "createdAt": "2025-12-01T15:57:04.558Z"
+  },
+  {
+    "id": "1764604639191",
+    "email": "llm-test@example.com",
+    "password": "$2b$10$sDDPqmHkTFOUU9MAqRN1neTyTdr4QD1KF8bb5BBsLuktxotUSTUse",
+    "role": "student",
+    "createdAt": "2025-12-01T15:57:19.191Z"
+  },
+  {
+    "id": "1764604645096",
+    "email": "llm@example.com",
+    "password": "$2b$10$P.QwodcqB5m.Jb0DiSb1.uHPTFQAs7Zv84Bsq3cg3rZ8eKn04vUE2",
+    "role": "student",
+    "createdAt": "2025-12-01T15:57:25.096Z"
+  }
+]

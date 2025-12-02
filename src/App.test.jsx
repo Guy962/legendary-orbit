@@ -2,8 +2,15 @@ import { expect, test } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders JarvisEdu app header', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeDefined();
+  const heading = screen.getByText(/JarvisEdu — Prototype/i);
+  expect(heading).toBeDefined();
 });
+
+test('renders login form when not authenticated', () => {
+  render(<App />);
+  const loginHeading = screen.getByText(/Se connecter/i);
+  expect(loginHeading).toBeDefined();
+});
+

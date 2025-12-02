@@ -4,6 +4,18 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+// Register service worker via vite-plugin-pwa helper
+if (typeof window !== 'undefined') {
+  import('virtual:pwa-register')
+    .then(({ registerSW }) => {
+      const updateSW = registerSW({ immediate: true });
+      window.__jarvis_updateSW = updateSW;
+    })
+    .catch(() => {
+      // plugin not available or not running in Vite environment
+    });
+}
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
